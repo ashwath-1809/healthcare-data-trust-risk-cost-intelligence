@@ -1,0 +1,10 @@
+Dataset,Rows,Columns,Missing Values,Duplicates,Memory KB
+appointments.csv,1000,5,0,0,137.21
+claims.csv,1000,5,0,0,86.72
+cloud_usage.csv,100,5,0,0,4.04
+departments.csv,5,2,0,0,0.46
+encounters.csv,1000,7,0,0,153.15
+lab_results.csv,1000,5,0,0,86.63
+patients.csv,1000,5,0,0,180.59
+quality_events.csv,100,4,0,0,17.8
+readmission_predictions.csv,1000,4,0,0,75.66

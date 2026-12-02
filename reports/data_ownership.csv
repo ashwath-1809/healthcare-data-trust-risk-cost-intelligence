@@ -1,0 +1,6 @@
+Dataset,owner,steward
+patients,Hospital Administration,Patient Data Steward
+encounters,Operations Department,Operations Data Steward
+lab_results,Laboratory Department,Laboratory Data Steward
+claims,Finance Department,Finance Data Steward
+cloud_usage,IT Department,Cloud Operations Team

@@ -1,0 +1,6 @@
+Dataset,retention_period,action
+patients,As per applicable legal policy,Review and authorized deletion
+encounters,As per applicable legal policy,Review and authorized deletion
+appointments,As per applicable legal policy,Review and authorized deletion
+quality_events,Project-defined monitoring period,Archive or delete after review
+cloud_usage,Project-defined reporting period,Archive

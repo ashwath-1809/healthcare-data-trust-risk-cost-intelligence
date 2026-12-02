@@ -1,0 +1,101 @@
+event_id,dataset_name,issue_type,severity
+1,lab_results,Freshness Delay,Medium
+2,claims,Freshness Delay,Low
+3,encounters,Duplicate,Medium
+4,appointments,Duplicate,High
+5,lab_results,Freshness Delay,High
+6,patients,Missing Value,Medium
+7,claims,Missing Value,Low
+8,encounters,Freshness Delay,Medium
+9,encounters,Missing Value,Low
+10,appointments,Freshness Delay,Medium
+11,encounters,Duplicate,High
+12,claims,Missing Value,Low
+13,claims,Duplicate,High
+14,encounters,Schema Drift,Low
+15,claims,Duplicate,Medium
+16,claims,Schema Drift,High
+17,patients,Duplicate,High
+18,lab_results,Duplicate,Low
+19,claims,Missing Value,Low
+20,claims,Duplicate,Low
+21,appointments,Freshness Delay,High
+22,lab_results,Missing Value,Medium
+23,lab_results,Missing Value,Low
+24,lab_results,Missing Value,Medium
+25,encounters,Duplicate,Low
+26,patients,Missing Value,Medium
+27,patients,Schema Drift,Low
+28,appointments,Schema Drift,Medium
+29,lab_results,Duplicate,High
+30,lab_results,Missing Value,Low
+31,claims,Freshness Delay,Low
+32,encounters,Freshness Delay,High
+33,encounters,Schema Drift,Low
+34,appointments,Duplicate,Low
+35,patients,Duplicate,High
+36,lab_results,Duplicate,High
+37,appointments,Duplicate,Medium
+38,encounters,Duplicate,High
+39,encounters,Missing Value,High
+40,encounters,Missing Value,Low
+41,lab_results,Missing Value,High
+42,lab_results,Freshness Delay,Low
+43,lab_results,Missing Value,High
+44,claims,Duplicate,High
+45,patients,Duplicate,Medium
+46,encounters,Freshness Delay,High
+47,encounters,Freshness Delay,High
+48,claims,Schema Drift,Low
+49,encounters,Freshness Delay,Low
+50,encounters,Schema Drift,Medium
+51,lab_results,Missing Value,High
+52,lab_results,Duplicate,Low
+53,patients,Schema Drift,High
+54,encounters,Schema Drift,Medium
+55,appointments,Schema Drift,Low
+56,encounters,Freshness Delay,Low
+57,encounters,Freshness Delay,Medium
+58,patients,Freshness Delay,High
+59,appointments,Schema Drift,Low
+60,encounters,Missing Value,Low
+61,appointments,Duplicate,Medium
+62,lab_results,Freshness Delay,Medium
+63,lab_results,Missing Value,Medium
+64,appointments,Freshness Delay,High
+65,encounters,Freshness Delay,High
+66,appointments,Schema Drift,High
+67,appointments,Schema Drift,Medium
+68,lab_results,Freshness Delay,Low
+69,appointments,Duplicate,High
+70,claims,Freshness Delay,Medium
+71,claims,Duplicate,High
+72,lab_results,Missing Value,Low
+73,encounters,Freshness Delay,Low
+74,encounters,Duplicate,Medium
+75,lab_results,Missing Value,Low
+76,encounters,Missing Value,Medium
+77,patients,Schema Drift,Medium
+78,claims,Missing Value,Medium
+79,patients,Schema Drift,Medium
+80,patients,Missing Value,Low
+81,patients,Missing Value,Low
+82,lab_results,Duplicate,Low
+83,patients,Duplicate,Low
+84,appointments,Schema Drift,Medium
+85,encounters,Freshness Delay,Medium
+86,lab_results,Duplicate,Low
+87,appointments,Missing Value,High
+88,appointments,Schema Drift,High
+89,claims,Schema Drift,High
+90,claims,Schema Drift,Low
+91,appointments,Missing Value,Medium
+92,claims,Duplicate,Medium
+93,encounters,Freshness Delay,High
+94,encounters,Schema Drift,High
+95,claims,Missing Value,Medium
+96,patients,Duplicate,High
+97,appointments,Duplicate,High
+98,encounters,Freshness Delay,Medium
+99,claims,Schema Drift,High
+100,claims,Missing Value,High

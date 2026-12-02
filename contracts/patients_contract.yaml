@@ -1,0 +1,55 @@
+contract:
+  name: patients_data_contract
+  version: 1.0
+  description: Healthcare patient dataset contract
+
+  owner:
+    team: Healthcare Data Engineering
+    responsible: Data Steward
+
+  freshness:
+    expected_frequency: daily
+    sla_hours: 24
+
+  primary_key:
+    - patient_id
+
+  schema:
+
+    type: object
+
+    required:
+      - patient_id
+      - age
+      - gender
+      - city
+      - registration_date
+
+    properties:
+
+      patient_id:
+        type: integer
+        minimum: 1
+
+      age:
+        type: integer
+        minimum: 18
+        maximum: 89
+
+      gender:
+        type: string
+        enum:
+          - Male
+          - Female
+
+      city:
+        type: string
+        enum:
+          - Chennai
+          - Mumbai
+          - Delhi
+          - Bangalore
+
+      registration_date:
+        type: string
+        format: date

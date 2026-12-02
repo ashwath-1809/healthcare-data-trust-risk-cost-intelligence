@@ -1,0 +1,33 @@
+{
+    "pipeline_name": "Healthcare Patient Data Pipeline",
+    "source": "data/synthetic/patients.csv",
+    "destination": "MySQL - healthcare_analytics",
+    "execution_time": "2026-11-26T06:17:19.034151+00:00",
+    "processing_steps": [
+        {
+            "step": 1,
+            "name": "Data Ingestion",
+            "tool": "Python Pandas"
+        },
+        {
+            "step": 2,
+            "name": "Data Contract Validation",
+            "tool": "YAML and JSON Schema"
+        },
+        {
+            "step": 3,
+            "name": "Data Quality Validation",
+            "tool": "Python"
+        },
+        {
+            "step": 4,
+            "name": "Database Loading",
+            "tool": "MySQL"
+        },
+        {
+            "step": 5,
+            "name": "Dashboard Generation",
+            "tool": "Power BI"
+        }
+    ]
+}

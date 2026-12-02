@@ -1,0 +1,6 @@
+Business Term,definition,category
+Patient Volume,Total number of patient records,Operational Analytics
+Average Waiting Time,Average time patients wait for service,Operational Analytics
+Readmission Rate,Percentage of eligible discharged patients readmitted within a defined period,Clinical Analytics
+Data Quality Score,Measure of compliance with defined data quality rules,Data Governance
+Data Freshness,How recently data was received or updated,Data Observability
